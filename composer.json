@@ -3,9 +3,12 @@
   "description": "Architecture context attributes, inline enum rule definitions, validation and summarization helpers for PHP projects.",
   "type": "library",
   "keywords": [
+    "agent-loop",
     "architecture",
     "attribute",
+    "coding-agent",
     "context",
+    "deterministic",
     "enum",
     "php",
     "rule",
