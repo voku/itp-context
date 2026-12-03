@@ -206,7 +206,9 @@ parameters:
         itpContext: true
 ```
 
-`vendor/bin/phpstan analyse` then appends one advisory `architecture[<rule id>]` notice per rule that applies to the files PHPStan analysed in this run: `phpstan analyse src/Database.php` only reports the rules of that file, `phpstan analyse` reports every rule used in the project. No Git, no diff and no state file are involved, and notices never change PHPStan's exit code. See the formatter's documentation for output formats and redaction.
+`vendor/bin/phpstan analyse` then appends one advisory `architecture[<rule id>]` notice per rule that applies to the files **in which PHPStan reports issues** in this run. A file that PHPStan analyses without an issue contributes no notice, so a green run prints none. No Git, no diff and no state file are involved, and notices never change PHPStan's exit code. See the formatter's documentation for output formats and redaction.
+
+The notices are a repair aid, not a way to read the rules before an edit: in six dogfood runs with the integration enabled, every PHPStan run was green and no agent received a notice ([voku/agent-loop E7](https://github.com/voku/agent-loop/blob/2dbda27e/docs/dogfood/2026-12-03-agent-stack-experiments.md)). To see the rules of a file before changing it, use `vendor/bin/itp-context-summarize <file>` or `vendor/bin/itp-context-source-hints --root=. --file=<file>`.
 
 ### 5. Export agent-friendly context for a source tree
 
