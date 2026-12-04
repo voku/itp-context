@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- docs: the README said the `phpstan-agent-format` integration reports the rules of every analysed file; it reports only the rules of files in which PHPStan reports issues, so a green run prints no notice. The README now says so and points to `itp-context-summarize` / `itp-context-source-hints` for reading rules before an edit.
+- docs: the README said the `phpstan-agent-format` integration reports the rules of every analysed file; it reports only the rules of files in which PHPStan reports issues, so a green run prints no notice. The README now says so and points to `itp-context-summarize` for reading a file's rules before an edit, and to `itp-context-source-hints` for discovering which rules apply.
 
 ## 0.4.1
 
