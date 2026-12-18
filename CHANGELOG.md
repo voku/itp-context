@@ -3,6 +3,7 @@
 ## 0.4.2
 
 - docs: the README said the `phpstan-agent-format` integration reports the rules of every analysed file; it reports only the rules of files in which PHPStan reports issues, so a green run prints no notice. The README now says so and points to `itp-context-summarize` for reading a file's rules before an edit, and to `itp-context-source-hints` for discovering which rules apply.
+- the Composer dist archive no longer ships the repository's agent entrypoints `AGENTS.md`, `CLAUDE.md`, `CODEX.md` and `GEMINI.md`. The library-usage skill `docs/skills/itp-context.md` and the self-export snapshot under `docs/package-export` still ship.
 
 ## 0.4.1
 
